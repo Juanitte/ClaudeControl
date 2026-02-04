@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contienen secretos)
+.env
+server/.env
+
+# Build output
+client/dist/
+
+# SQLite database
+server/data/
+
+# SSL certificates (locales, generados con mkcert)
+server/certs/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude utils
+.claude/
